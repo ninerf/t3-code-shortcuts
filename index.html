@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T3 Code shortcuts for Windows and macOS</title>
+<meta name="description" content="Find T3 Code keyboard shortcuts by action, command ID or key combination. Compare Windows and macOS, jump to a section or print a filtered cheat sheet.">
+<meta name="theme-color" content="#f5f0fa">
+<meta property="og:title" content="T3 Code shortcuts for Windows and macOS">
+<meta property="og:description" content="Find T3 Code keyboard shortcuts by action, command ID or key combination. Compare Windows and macOS, jump to a section or print a filtered cheat sheet.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://ninerf.github.io/t3-code-shortcuts/">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="search.js" defer></script>
+</head>
+<body id="top">
+<a href="#start" class="skip">Skip to shortcuts</a>
+<header class="wrap">
+<a class="brand" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 9h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 14h8"/></svg>T3 Code <span> / </span> Community guide</a>
+<div class="links">
+<a href="https://github.com/ninerf/t3-code-shortcuts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-4l-4-2-2-5 1-6 5 2h6l5-2 1 6-2 5-4 2v4M9 19H6l-3-3"/></svg>GitHub</a>
+<button id="print" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 13h12v8H6z M18 11h.1"/></svg>Print</button>
+</div>
+</header>
+<div class="hero"><div class="wrap"><div><h1>T3 Code shortcuts</h1>
+<p>Find a command, compare keys and see when each shortcut works.</p></div><svg class="art" aria-hidden="true" viewBox="0 0 310 142">
+<defs>
+<linearGradient id="face" x2=".15" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eeeaf9"/></linearGradient>
+<linearGradient id="pink" x2=".1" y2="1"><stop stop-color="#ffa1cf"/><stop offset="1" stop-color="#fd72b1"/></linearGradient>
+<g id="key"><rect y="10" width="80" height="80" rx="16" fill="#4e385d"/><rect y="6" width="80" height="80" rx="16" fill="#c7b7da"/><rect width="80" height="76" rx="16" fill="url(#face)"/></g>
+</defs>
+<g transform="translate(20 33) rotate(-6 130 40)" stroke="#41274f" stroke-width="2.2" stroke-linejoin="round">
+<use href="#key"/><path d="M48 30H32a7 7 0 1 1 0-7v30a7 7 0 1 1-7-7h30a7 7 0 1 1-7 7V23a7 7 0 1 1 7 7z" transform="translate(0 0)" fill="none" stroke-width="3.6"/>
+<g transform="translate(92 -14)"><rect y="10" width="80" height="80" rx="16" fill="#4e385d"/><rect y="6" width="80" height="80" rx="16" fill="#cc457f"/><rect width="80" height="76" rx="16" fill="url(#pink)"/><path d="M21 40l19-20 19 20H48v16H32V40z" stroke-width="3" fill="#fff5fc"/></g>
+<g transform="translate(184 0)"><use href="#key"/><path d="M29 23v30m23-30L30 43m8-7 14 17" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</g></svg></div></div>
+<div class="tools"><div class="wrap">
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0zm-2 5 6 6"/></svg><input id="query" type="search" placeholder="Search actions, keys or command IDs" aria-label="Search shortcuts" aria-keyshortcuts="/" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+<div class="switch" role="group" aria-label="Platform">
+<button data-os="both" aria-pressed="true">Both</button><button data-os="win" aria-pressed="false">Windows</button><button data-os="mac" aria-pressed="false">macOS</button>
+</div>
+<select aria-label="Jump to section" id="jump"><option value="">Sections</option><option value="start">Start and find</option><option value="composer">Send and queue</option><option value="models">Models and workspace</option><option value="threads">Threads and history</option><option value="panels">Panels and focus</option><option value="terminal">Terminal</option><option value="preview">Preview and Find</option><option value="usage">Usage and appearance</option><option value="desktop">Desktop and editing</option><option value="files">File explorer</option><option value="editor">Code editor</option><option value="unassigned">Unassigned</option></select>
+</div></div>
+<div class="wrap layout">
+<nav aria-label="Shortcut sections"><a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z M8 9l3 3-3 3m5 0h3"/></svg>Start and find</a>
+<a href="#composer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4l18 8-18 8 3-8z M6 12h15"/></svg>Send and queue</a>
+<a href="#models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Models and workspace</a>
+<a href="#threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4z M8 9h8m-8 4h5"/></svg>Threads and history</a>
+<a href="#panels"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M9 4v16m6-16v16"/></svg>Panels and focus</a>
+<a href="#terminal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Terminal</a>
+<a href="#preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v12H3z M8 21h8m-4-4v4"/></svg>Preview and Find</a>
+<a href="#usage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V4m5 15v-6m5 6V7"/></svg>Usage and appearance</a>
+<a href="#desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zm10 0h6v7h-6zM4 14h7v6H4zm10 0h6v6h-6z"/></svg>Desktop and editing</a>
+<a href="#files"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7l2 3h9v11H3z"/></svg>File explorer</a>
+<a href="#editor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5m-4-13-2 16"/></svg>Code editor</a>
+<a href="#unassigned"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15h8"/></svg>Unassigned</a>
+<div class="legend">⌘ Command · ⌥ Option<br>⌃ Control · ⇧ Shift</div></nav>
+<main><div id="feedback" hidden><div role="status" id="status"></div><button id="reset">Clear search</button></div>
+<section id="start">
+<h2><a href="#start">Start and find</a></h2>
+<p>Use these outside the terminal. Find searches the focused pane.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="commandPalette.toggle" title="commandPalette.toggle"><th scope="row">Open or close the command palette<small>Type &gt; to show actions only.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>K</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>K</kbd></span></td></tr>
+<tr data-ids="chat.new" title="chat.new"><th scope="row">Start a thread<small>Uses your new-thread settings.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>N</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>O</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>N</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>O</kbd></span></td></tr>
+<tr data-ids="chat.newLocal" title="chat.newLocal"><th scope="row">Start a local thread</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>N</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>N</kbd></span></td></tr>
+<tr data-ids="chat.newWithoutProject" title="chat.newWithoutProject"><th scope="row">Start without a project</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>N</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>N</kbd></span></td></tr>
+<tr data-ids="filePicker.toggle" title="filePicker.toggle"><th scope="row">Find a file</th><td class="win"><span><kbd>Ctrl</kbd><kbd>P</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>P</kbd></span></td></tr>
+<tr data-ids="projectSearch.toggle" title="projectSearch.toggle"><th scope="row">Search the project</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="chat.find" title="chat.find"><th scope="row">Find in the current thread<small>Searches messages and plans. A focused preview or diff handles Find first.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="editor.openFavorite" title="editor.openFavorite"><th scope="row">Open in your favorite editor<small>Also available from a terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>O</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>O</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Open settings<small>Desktop. Choose Keybindings to change a shortcut.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>,</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>,</kbd></span></td></tr></tbody></table>
+</section>
+<section id="composer">
+<h2><a href="#composer">Send and queue</a></h2>
+<p>These shortcuts assume Enter sends. If Settings → Chat → Send shortcut requires Ctrl+Enter or Cmd+Return, add Shift to send and advance, change the follow-up action or start in the background.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="" title=""><th scope="row">Send the prompt<small>While running, use your default follow-up action.</small></th><td class="win"><span><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Return</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Insert a new line</th><td class="win"><span><kbd>Shift</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.sendAndNextThread" title="composer.sendAndNextThread"><th scope="row">Send and go to the next thread<small>Idle thread. Queued or background work can keep you here.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.sendAlternate" title="composer.sendAlternate"><th scope="row">Switch between queue and steer for one message<small>While a turn runs. Uses the opposite of your default.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.sendBackground" title="composer.sendBackground"><th scope="row">Start in the background<small>New draft. Leaves you in a fresh draft.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.sendBackground" title="composer.sendBackground"><th scope="row">Start in the background with Alt or Option<small>New draft.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.sendAndNewThread" title="composer.sendAndNewThread"><th scope="row">Send and open a new draft<small>Existing thread.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="thread.steerQueuedMessage" title="thread.steerQueuedMessage"><th scope="row">Send the first queued message<small>Use physical Ctrl on both platforms. On Windows, leave the composer empty or move focus outside text fields. On Mac it also works while typing. Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="thread.steerQueuedMessage" title="thread.steerQueuedMessage"><th scope="row">Send the first queued message while typing<small>Outside the terminal. Check your Send shortcut setting if this also matches another action.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="thread.editQueuedMessage" title="thread.editQueuedMessage"><th scope="row">Edit the last queued message<small>Place the caret at the start of the composer.</small></th><td class="win"><span><kbd>Alt</kbd><kbd>↑</kbd></span></td><td class="mac"><span><kbd>Option</kbd><kbd>↑</kbd></span></td></tr>
+<tr data-ids="thread.stop" title="thread.stop"><th scope="row">Stop the running turn<small>Focus the empty composer or leave text fields, preview and terminal. Esc closes an open menu, dialog or Find bar first.</small></th><td class="win"><span><kbd>Esc</kbd></span></td><td class="mac"><span><kbd>Esc</kbd></span></td></tr>
+<tr data-ids="composer.stash" title="composer.stash"><th scope="row">Stash the draft<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>S</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>S</kbd></span></td></tr>
+<tr data-ids="composer.dictation" title="composer.dictation"><th scope="row">Start or finish dictation<small>Outside the terminal. Esc discards the recording.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>D</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>D</kbd></span></td></tr></tbody></table>
+</section>
+<section id="models">
+<h2><a href="#models">Models and workspace settings</a></h2>
+<p>Open the picker outside the terminal. On desktop, the number shortcuts select models while the picker is open.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="modelPicker.toggle" title="modelPicker.toggle"><th scope="row">Open or close the model picker</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>M</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>M</kbd></span></td></tr>
+<tr data-ids="modelPicker.jump.1 modelPicker.jump.2 modelPicker.jump.3 modelPicker.jump.4 modelPicker.jump.5 modelPicker.jump.6 modelPicker.jump.7 modelPicker.jump.8 modelPicker.jump.9" title="modelPicker.jump.1, modelPicker.jump.2, modelPicker.jump.3, modelPicker.jump.4, modelPicker.jump.5, modelPicker.jump.6, modelPicker.jump.7, modelPicker.jump.8, modelPicker.jump.9"><th scope="row">Choose model 1–9<small>Model picker open.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>1–9</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>1–9</kbd></span></td></tr>
+<tr data-ids="modelPicker.previousProvider" title="modelPicker.previousProvider"><th scope="row">Previous provider<small>Model picker open.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>↑</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>↑</kbd></span></td></tr>
+<tr data-ids="modelPicker.nextProvider" title="modelPicker.nextProvider"><th scope="row">Next provider<small>Model picker open.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>↓</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Move to providers<small>In the model picker. Use → to return or open effort levels.</small></th><td class="win"><span><kbd>←</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Tab</kbd></span></td><td class="mac"><span><kbd>←</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Tab</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Move and choose<small>In the model picker.</small></th><td class="win"><span><kbd>↑</kbd></span> <small>or</small> <span><kbd>↓</kbd></span> <small>then</small> <span><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>↑</kbd></span> <small>or</small> <span><kbd>↓</kbd></span> <small>then</small> <span><kbd>Return</kbd></span></td></tr>
+<tr data-ids="composer.host" title="composer.host"><th scope="row">Choose host or environment</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>H</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>H</kbd></span></td></tr>
+<tr data-ids="composer.effort" title="composer.effort"><th scope="row">Choose reasoning effort</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>E</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>E</kbd></span></td></tr>
+<tr data-ids="composer.decreaseEffort" title="composer.decreaseEffort"><th scope="row">Decrease effort<small>Physical Ctrl on Mac too. Outside previews and other text fields.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>,</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>,</kbd></span></td></tr>
+<tr data-ids="composer.increaseEffort" title="composer.increaseEffort"><th scope="row">Increase effort<small>Physical Ctrl on Mac too. Outside previews and other text fields.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>.</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>.</kbd></span></td></tr>
+<tr data-ids="composer.mode" title="composer.mode"><th scope="row">Choose permissions mode</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="composer.workspace" title="composer.workspace"><th scope="row">Choose workspace mode</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>X</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>X</kbd></span></td></tr>
+<tr data-ids="composer.previousWorktree" title="composer.previousWorktree"><th scope="row">Reuse the previous worktree</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>L</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>L</kbd></span></td></tr>
+<tr data-ids="composer.branch" title="composer.branch"><th scope="row">Choose a Git branch</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>G</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>G</kbd></span></td></tr></tbody></table>
+</section>
+<section id="threads">
+<h2><a href="#threads">Threads and history</a></h2>
+<p>The desktop Tab shortcuts follow sidebar order. Use Back and Forward to retrace your navigation.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="thread.jump.1 thread.jump.2 thread.jump.3 thread.jump.4 thread.jump.5 thread.jump.6 thread.jump.7 thread.jump.8 thread.jump.9" title="thread.jump.1, thread.jump.2, thread.jump.3, thread.jump.4, thread.jump.5, thread.jump.6, thread.jump.7, thread.jump.8, thread.jump.9"><th scope="row">Open visible thread 1–9<small>Desktop, with the model picker closed.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>1–9</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>1–9</kbd></span></td></tr>
+<tr data-ids="thread.next" title="thread.next"><th scope="row">Next thread<small>Desktop. Use Ctrl on Mac too.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Tab</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Tab</kbd></span></td></tr>
+<tr data-ids="thread.previous" title="thread.previous"><th scope="row">Previous thread<small>Desktop. Use Ctrl on Mac too.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Tab</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Tab</kbd></span></td></tr>
+<tr data-ids="thread.previous" title="thread.previous"><th scope="row">Previous thread with brackets<small>On Mac, focus outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>[</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>[</kbd></span></td></tr>
+<tr data-ids="thread.next" title="thread.next"><th scope="row">Next thread with brackets<small>On Mac, focus outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>]</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>]</kbd></span></td></tr>
+<tr data-ids="navigation.back" title="navigation.back"><th scope="row">Go back<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>[</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>[</kbd></span></td></tr>
+<tr data-ids="navigation.forward" title="navigation.forward"><th scope="row">Go forward<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>]</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>]</kbd></span></td></tr>
+<tr data-ids="thread.pin" title="thread.pin"><th scope="row">Pin or unpin the thread<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>P</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>P</kbd></span></td></tr>
+<tr data-ids="thread.settle" title="thread.settle"><th scope="row">Settle the thread<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>S</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>S</kbd></span></td></tr>
+<tr data-ids="thread.undo" title="thread.undo"><th scope="row">Undo a recent sidebar action<small>Within five seconds, outside the terminal and text fields.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Z</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Z</kbd></span></td></tr>
+<tr data-ids="thread.copyReference" title="thread.copyReference"><th scope="row">Copy a link or thread reference<small>Outside the terminal. Copies the applicable right-panel link, such as a PR URL, or a thread reference.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>C</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>C</kbd></span></td></tr>
+<tr data-ids="pullRequest.copyNumber" title="pullRequest.copyNumber"><th scope="row">Copy the pull request number<small>Open PR, outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>K</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>K</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Rename the focused thread<small>Focus its sidebar row. Enter or Space opens the thread.</small></th><td class="win"><span><kbd>F2</kbd></span></td><td class="mac"><span><kbd>F2</kbd></span></td></tr></tbody></table>
+</section>
+<section id="panels">
+<h2><a href="#panels">Panels and focus</a></h2>
+<table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="sidebar.toggle" title="sidebar.toggle"><th scope="row">Show or hide the sidebar<small>Windows leaves Ctrl+B to the terminal when focused.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>B</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>B</kbd></span></td></tr>
+<tr data-ids="threadPanel.toggle" title="threadPanel.toggle"><th scope="row">Show or hide the thread panel<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>B</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>B</kbd></span></td></tr>
+<tr data-ids="rightPanel.toggle" title="rightPanel.toggle"><th scope="row">Show or hide the right panel</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>B</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>B</kbd></span></td></tr>
+<tr data-ids="rightPanel.toggleMaximized" title="rightPanel.toggleMaximized"><th scope="row">Maximize or restore the right panel</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>E</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>E</kbd></span></td></tr>
+<tr data-ids="rightPanel.new" title="rightPanel.new"><th scope="row">Open a right-panel tab<small>Right panel open, outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>T</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>T</kbd></span></td></tr>
+<tr data-ids="rightPanel.close" title="rightPanel.close"><th scope="row">Close the active tab or selected tabs<small>Outside the terminal. Browsers may intercept this.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>W</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>W</kbd></span></td></tr>
+<tr data-ids="view.reopenClosed" title="view.reopenClosed"><th scope="row">Reopen the last closed tab<small>Reopened browser tabs start fresh.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>T</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>T</kbd></span></td></tr>
+<tr data-ids="diff.toggle" title="diff.toggle"><th scope="row">Show or hide the diff<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>D</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>D</kbd></span></td></tr>
+<tr data-ids="workspace.focusNext" title="workspace.focusNext"><th scope="row">Focus the next workspace area</th><td class="win"><span><kbd>F6</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>F6</kbd></span></td><td class="mac"><span><kbd>F6</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>F6</kbd></span></td></tr>
+<tr data-ids="workspace.focusPrevious" title="workspace.focusPrevious"><th scope="row">Focus the previous workspace area</th><td class="win"><span><kbd>Shift</kbd><kbd>F6</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F6</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>F6</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>F6</kbd></span></td></tr></tbody></table>
+</section>
+<section id="terminal">
+<h2><a href="#terminal">Terminal</a></h2>
+<p>Focus the terminal for every action except Toggle. On Mac, the bracket shortcuts switch terminals while the terminal has focus. Elsewhere they switch threads.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="terminal.toggle" title="terminal.toggle"><th scope="row">Toggle the terminal</th><td class="win"><span><kbd>Ctrl</kbd><kbd>J</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>J</kbd></span></td></tr>
+<tr data-ids="terminal.new" title="terminal.new"><th scope="row">New terminal</th><td class="win"><span><kbd>Ctrl</kbd><kbd>N</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>N</kbd></span></td></tr>
+<tr data-ids="terminal.split" title="terminal.split"><th scope="row">Split the terminal</th><td class="win"><span><kbd>Ctrl</kbd><kbd>D</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>D</kbd></span></td></tr>
+<tr data-ids="terminal.splitVertical" title="terminal.splitVertical"><th scope="row">Split vertically</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>D</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>D</kbd></span></td></tr>
+<tr data-ids="terminal.previous" title="terminal.previous"><th scope="row">Previous terminal<small>Requires terminal focus.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>[</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>[</kbd></span></td></tr>
+<tr data-ids="terminal.next" title="terminal.next"><th scope="row">Next terminal<small>Requires terminal focus.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>]</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>]</kbd></span></td></tr>
+<tr data-ids="terminal.close" title="terminal.close"><th scope="row">Close the focused terminal</th><td class="win"><span><kbd>Ctrl</kbd><kbd>W</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>W</kbd></span></td></tr></tbody></table>
+</section>
+<section id="preview">
+<h2><a href="#preview">Preview and Find</a></h2>
+<p>Focus the preview to use its shortcuts. A desktop browser page may intercept Find. In that case use its menu.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="preview.toggle" title="preview.toggle"><th scope="row">Show or hide the preview<small>Works outside the preview too.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>J</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>J</kbd></span></td></tr>
+<tr data-ids="preview.focusUrl" title="preview.focusUrl"><th scope="row">Focus the URL bar</th><td class="win"><span><kbd>Ctrl</kbd><kbd>L</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>L</kbd></span></td></tr>
+<tr data-ids="preview.refresh" title="preview.refresh"><th scope="row">Refresh the preview</th><td class="win"><span><kbd>Ctrl</kbd><kbd>R</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>R</kbd></span></td></tr>
+<tr data-ids="preview.find" title="preview.find"><th scope="row">Find on a page or in a PDF<small>Desktop browser tab or PDF pane.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="preview.zoomIn" title="preview.zoomIn"><th scope="row">Zoom in</th><td class="win"><span><kbd>Ctrl</kbd><kbd>=</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>+</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>=</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>+</kbd></span></td></tr>
+<tr data-ids="preview.zoomOut" title="preview.zoomOut"><th scope="row">Zoom out</th><td class="win"><span><kbd>Ctrl</kbd><kbd>-</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>-</kbd></span></td></tr>
+<tr data-ids="preview.resetZoom" title="preview.resetZoom"><th scope="row">Reset zoom</th><td class="win"><span><kbd>Ctrl</kbd><kbd>0</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>0</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Find in loaded changes<small>Focus a diff or PR Code tab.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Next or previous match<small>In thread Find. Esc closes Find.</small></th><td class="win"><span><kbd>Enter</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Return</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Leave the streamed browser page</th><td class="win"><span><kbd>Shift</kbd><kbd>Esc</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>Esc</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle image zoom<small>In the image viewer. Use + and − to zoom, 0 to fit.</small></th><td class="win"><span><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Return</kbd></span></td></tr></tbody></table>
+</section>
+<section id="usage">
+<h2><a href="#usage">Usage and appearance</a></h2>
+<p>Open Usage outside the terminal. Its view and time shortcuts apply while the Usage page is open.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="usage.open" title="usage.open"><th scope="row">Show or hide Usage</th><td class="win"><span><kbd>Ctrl</kbd><kbd>U</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>U</kbd></span></td></tr>
+<tr data-ids="usage.cost" title="usage.cost"><th scope="row">Show cost</th><td class="win"><span><kbd>C</kbd></span></td><td class="mac"><span><kbd>C</kbd></span></td></tr>
+<tr data-ids="usage.tokens" title="usage.tokens"><th scope="row">Show tokens</th><td class="win"><span><kbd>T</kbd></span></td><td class="mac"><span><kbd>T</kbd></span></td></tr>
+<tr data-ids="usage.limits" title="usage.limits"><th scope="row">Show limits</th><td class="win"><span><kbd>L</kbd></span></td><td class="mac"><span><kbd>L</kbd></span></td></tr>
+<tr data-ids="usage.period.day" title="usage.period.day"><th scope="row">Past 24 hours</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>1</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>1</kbd></span></td></tr>
+<tr data-ids="usage.period.week" title="usage.period.week"><th scope="row">Past 7 days</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>2</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>2</kbd></span></td></tr>
+<tr data-ids="usage.period.month" title="usage.period.month"><th scope="row">Past 30 days</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>3</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>3</kbd></span></td></tr>
+<tr data-ids="usage.period.quarter" title="usage.period.quarter"><th scope="row">Past 90 days</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>4</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>4</kbd></span></td></tr>
+<tr data-ids="theme.select" title="theme.select"><th scope="row">Choose a theme<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="appearance.cycle" title="appearance.cycle"><th scope="row">Cycle appearance<small>Outside the terminal.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Shift</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>Shift</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="themeEditor.toggle" title="themeEditor.toggle"><th scope="row">Toggle the theme editor</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Shift</kbd><kbd>T</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>Shift</kbd><kbd>T</kbd></span></td></tr></tbody></table>
+</section>
+<section id="desktop">
+<h2><a href="#desktop">Desktop and editing</a></h2>
+<p>These menu and feature shortcuts are separate from the 102 configurable rules. The focused editor can handle a key first.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="" title=""><th scope="row">Paste as plain text<small>Keeps a large paste inline in the composer.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>V</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>V</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Cut, copy or paste</th><td class="win"><span><kbd>Ctrl</kbd><kbd>X</kbd></span> <span><kbd>Ctrl</kbd><kbd>C</kbd></span> <span><kbd>Ctrl</kbd><kbd>V</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>X</kbd></span> <span><kbd>Cmd</kbd><kbd>C</kbd></span> <span><kbd>Cmd</kbd><kbd>V</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Select all</th><td class="win"><span><kbd>Ctrl</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Undo text editing</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Z</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Z</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Redo text editing</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Y</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>Z</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Save a citation comment<small>Add Shift for a new line.</small></th><td class="win"><span><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Return</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Save and send a citation</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Reload the app<small>Outside the preview.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>R</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>R</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Force reload</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>R</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>R</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Zoom the app in<small>Also supports numpad + and, on Mac, Cmd+Shift+=.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>=</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>+</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>=</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>+</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Zoom the app out<small>Also supports numpad − with the same modifier.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>-</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>-</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Reset app zoom<small>Also supports numpad 0 with the same modifier.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>0</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>0</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle full screen</th><td class="win"><span><kbd>F11</kbd></span></td><td class="mac"><span><kbd>Ctrl</kbd><kbd>Cmd</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle developer tools</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>I</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>I</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Close focused developer tools</th><td class="win"><span><kbd>Ctrl</kbd><kbd>W</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>W</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Hide T3 Code</th><td class="win">—</td><td class="mac"><span><kbd>Cmd</kbd><kbd>H</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Hide other apps</th><td class="win">—</td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>H</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Minimize the window<small>Mac menu shortcut.</small></th><td class="win">—</td><td class="mac"><span><kbd>Cmd</kbd><kbd>M</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Capture a window with Snapshot<small>Optional. Enable Snapshot first. Press both Shift keys together in the other app.</small></th><td class="win">Both Shift keys</td><td class="mac">Both Shift keys</td></tr>
+<tr data-ids="" title=""><th scope="row">Quit T3 Code<small>Default Hold mode accepts a 1.2-second hold or two presses within 0.5 seconds.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Q</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Q</kbd></span></td></tr></tbody></table>
+</section>
+<section id="files">
+<h2><a href="#files">File explorer and selection</a></h2>
+<p>Use these with focus in the file tree. Editing and context actions depend on permissions.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="" title=""><th scope="row">Move through items</th><td class="win"><span><kbd>↑</kbd></span> <small>or</small> <span><kbd>↓</kbd></span></td><td class="mac"><span><kbd>↑</kbd></span> <small>or</small> <span><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Expand or move into a folder</th><td class="win"><span><kbd>→</kbd></span></td><td class="mac"><span><kbd>→</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Collapse or move to the parent</th><td class="win"><span><kbd>←</kbd></span></td><td class="mac"><span><kbd>←</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Go to the first or last item</th><td class="win"><span><kbd>Home</kbd></span> <small>or</small> <span><kbd>End</kbd></span></td><td class="mac"><span><kbd>Home</kbd></span> <small>or</small> <span><kbd>End</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Extend the selection</th><td class="win"><span><kbd>Shift</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>↓</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle the focused item’s selection<small>The operating system may reserve this combination.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Space</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Space</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Select all visible items</th><td class="win"><span><kbd>Ctrl</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Search the tree<small>Use ↑ and ↓ to move, Enter to select and Esc to close.</small></th><td class="win">Type a letter <small>or</small> <span><kbd>digit</kbd></span></td><td class="mac">Type a letter <small>or</small> <span><kbd>digit</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Rename an item</th><td class="win"><span><kbd>F2</kbd></span></td><td class="mac"><span><kbd>F2</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Open the context menu<small>Also works on supported sidebar rows.</small></th><td class="win"><span><kbd>Shift</kbd><kbd>F10</kbd></span> <small>or</small> <span><kbd>Menu</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>F10</kbd></span></td></tr></tbody></table>
+</section>
+<section id="editor">
+<h2><a href="#editor">Code editor</a></h2>
+<p>These apply when the embedded code editor handles the keys. Read-only views limit editing commands.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="" title=""><th scope="row">Indent or outdent<small>In the theme code editor, Esc then Tab moves focus out.</small></th><td class="win"><span><kbd>Tab</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Tab</kbd></span></td><td class="mac"><span><kbd>Tab</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Tab</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Decrease or increase indentation</th><td class="win"><span><kbd>Ctrl</kbd><kbd>[</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>]</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>[</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>]</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Undo or redo<small>Windows also accepts Ctrl+Y.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Z</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Z</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Z</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>Z</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Find</th><td class="win"><span><kbd>Ctrl</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Find and replace</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>F</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Option</kbd><kbd>F</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Find the next match</th><td class="win"><span><kbd>Ctrl</kbd><kbd>D</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>D</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Move a line up or down<small>Mac also accepts Ctrl+Option+P or Ctrl+Option+N.</small></th><td class="win"><span><kbd>Alt</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Alt</kbd><kbd>↓</kbd></span></td><td class="mac"><span><kbd>Option</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Option</kbd><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Copy a line up or down</th><td class="win"><span><kbd>Shift</kbd><kbd>Alt</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Alt</kbd><kbd>↓</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>Option</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Shift</kbd><kbd>Option</kbd><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Insert a blank line</th><td class="win"><span><kbd>Ctrl</kbd><kbd>Enter</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>Return</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle a line comment</th><td class="win"><span><kbd>Ctrl</kbd><kbd>/</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>/</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Toggle a block comment</th><td class="win"><span><kbd>Shift</kbd><kbd>Alt</kbd><kbd>A</kbd></span></td><td class="mac"><span><kbd>Shift</kbd><kbd>Option</kbd><kbd>A</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Go to document start or end<small>Add Shift to select. Mac also accepts Cmd+Home or Cmd+End.</small></th><td class="win"><span><kbd>Ctrl</kbd><kbd>Home</kbd></span> <small>or</small> <span><kbd>Ctrl</kbd><kbd>End</kbd></span></td><td class="mac"><span><kbd>Cmd</kbd><kbd>↑</kbd></span> <small>or</small> <span><kbd>Cmd</kbd><kbd>↓</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Delete to the end of the line</th><td class="win">—</td><td class="mac"><span><kbd>Ctrl</kbd><kbd>K</kbd></span></td></tr>
+<tr data-ids="" title=""><th scope="row">Simplify the selection</th><td class="win"><span><kbd>Esc</kbd></span></td><td class="mac"><span><kbd>Esc</kbd></span></td></tr></tbody></table>
+</section>
+<section id="unassigned">
+<h2><a href="#unassigned">Commands without assigned keys</a></h2>
+<p>Assign these under Settings → Keybindings. Thread pop-out also requires the desktop Labs option.</p><table><thead><tr><th scope="col">Action</th><th class="win">Windows</th><th class="mac">macOS</th></tr></thead><tbody>
+<tr data-ids="thread.recent.next" title="thread.recent.next"><th scope="row">Next recently visited thread<small>thread.recent.next</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.recent.previous" title="thread.recent.previous"><th scope="row">Previous recently visited thread<small>thread.recent.previous</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="composer.cycleHost" title="composer.cycleHost"><th scope="row">Cycle hosts<small>composer.cycleHost</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="chat.citeSelection" title="chat.citeSelection"><th scope="row">Cite selected assistant text<small>chat.citeSelection</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.previousTurn" title="thread.previousTurn"><th scope="row">Previous prompt in the thread<small>thread.previousTurn</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.nextTurn" title="thread.nextTurn"><th scope="row">Next prompt in the thread<small>thread.nextTurn</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.toggleRead" title="thread.toggleRead"><th scope="row">Mark the thread read or unread<small>thread.toggleRead</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.popout" title="thread.popout"><th scope="row">Pop out or restore a thread window<small>thread.popout</small></th><td class="win">—</td><td class="mac">—</td></tr>
+<tr data-ids="thread.regenerateTitle" title="thread.regenerateTitle"><th scope="row">Regenerate the thread title<small>thread.regenerateTitle</small></th><td class="win">—</td><td class="mac">—</td></tr></tbody></table>
+</section>
+
+</main></div>
+<footer class="wrap">
+<strong>About this reference</strong>
+<p>Independent guide to T3 Code 0.1.19-nightly.20261230.7019. It covers 102 default bindings for 90 commands, nine unassigned commands and additional editor and desktop shortcuts. The Mac column follows the platform rules in this build.</p>
+<p>Open Settings → Keybindings to check your mappings. The last matching rule wins.</p>
+<a href="https://github.com/pingdotgg/t3code/blob/main/docs/user/keybindings.md">Official guide</a> · <a href="https://github.com/ninerf/t3-code-shortcuts/blob/main/SHORTCUTS.md">Markdown version</a> · <a href="https://github.com/ninerf/t3-code-shortcuts/issues">Report a correction</a> · <a href="#top">Back to top ↑</a>
+</footer>
+</body></html>
